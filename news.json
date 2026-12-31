@@ -1,11 +1,17 @@
-{"at":"2026-12-31T09:42:07Z","news":[
+{"at":"2026-12-31T21:42:00Z","news":[
+{"title":"KFC코리아 그룹웨어 유출","kind":"sec","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148383","when":"2026-12-31T09:37:00Z"},
+{"title":"소노, 고객정보 유출 인정","kind":"sec","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148382","when":"2026-12-31T09:19:00Z"},
 {"title":"앤트로픽도 해킹 표적 인정","kind":"sec","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148381","when":"2026-12-31T08:00:00Z"},
+{"title":"CISA, HaloPSA 악용 경고","kind":"sec","basis":"official","count":1,"source":"CISA","url":"https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog","when":"2026-12-31T00:00:00Z"},
+{"title":"ZeroTier 내부망 침해 공개","kind":"sec","basis":"party","count":1,"source":"Hacker News","url":"https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html","when":"2026-12-31T00:00:00Z"},
+{"title":"깃허브 Actions 결함 긴급조치","kind":"sec","basis":"party","count":1,"source":"Hacker News","url":"https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html","when":"2026-12-31T00:00:00Z"},
+{"title":"세아그룹 보안포털 해킹 유출","kind":"sec","basis":"party","count":1,"source":"데일리시큐","url":"https://www.dailysecu.com/news/articleView.html?idxno=210633","when":"2026-12-31T00:00:00Z"},
 {"title":"조호, 고객정보 탈취 확인","kind":"sec","basis":"party","count":1,"source":"Hacker News","url":"https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html","when":"2026-12-31T00:00:00Z"},
 {"title":"KG스틸 해킹, 개인정보 유출","kind":"sec","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148377","when":"2026-12-31T00:00:00Z"},
 {"title":"구글, 제미나이 코드 탈취 확인","kind":"sec","basis":"official","count":1,"source":"구글(CNBC)","url":"https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html","when":"2026-12-30T17:20:00Z"},
+{"title":"스위스 로잔시, 정보유출 확인","kind":"sec","basis":"party","count":1,"source":"SWI swissinfo","url":"https://www.swissinfo.ch/eng/various/city-of-lausanne-data-breach-confirmed-following-the-cyberattack/92614151","when":"2026-12-30T10:49:00Z"},
 {"title":"美, 양자내성암호 전환 앞당겨","kind":"sec","basis":"official","count":1,"source":"NIST","url":"https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition","when":"2026-12-30T00:00:00Z"},
 {"title":"CISA, 악용 취약점 8건 추가","kind":"sec","basis":"official","count":1,"source":"CISA","url":"https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog","when":"2026-12-30T00:00:00Z"},
 {"title":"아파치 재단 내부 시스템 침해","kind":"sec","basis":"party","count":1,"source":"Hacker News","url":"https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html","when":"2026-12-30T00:00:00Z"},
-{"title":"앤트로픽, 정보수집 코드 과도 인정","kind":"biz","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148349","when":"2026-12-30T00:00:00Z"},
-{"title":"법무부 비자 사이트 해킹 유출","kind":"sec","basis":"official","count":1,"source":"법무부(데일리시큐)","url":"https://www.dailysecu.com/news/articleView.html?idxno=210591","when":"2026-12-29T11:29:00Z"}
+{"title":"앤트로픽, 정보수집 코드 과도 인정","kind":"biz","basis":"party","count":1,"source":"보안뉴스","url":"https://www.boannews.com/news/articleView.html?idxno=148349","when":"2026-12-30T00:00:00Z"}
 ]}
