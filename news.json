@@ -1,6 +1,15 @@
 {
-"at": "2027-01-01T09:41:52Z",
+"at": "2027-01-01T21:42:30Z",
 "news": [
+{
+"title": "경기 장애인소득 정보 유출",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "뉴스1",
+"url": "https://www.news1.kr/local/gyeonggi/6405335",
+"when": "2027-01-01T05:28:00Z"
+},
 {
 "title": "伊 삭소SIM, 고객정보 유출",
 "kind": "sec",
@@ -56,6 +65,33 @@
 "when": "2027-01-01T01:30:00Z"
 },
 {
+"title": "AI 점검 중 Nuclei 오염",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "Hacker News",
+"url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+"when": "2027-01-01T00:00:00Z"
+},
+{
+"title": "앤트로픽, 대화 제목 전송",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "Hacker News",
+"url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+"when": "2027-01-01T00:00:00Z"
+},
+{
+"title": "릴레이, 해킹 의심에 중단",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "코인텔레그래프",
+"url": "https://cointelegraph-kr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+"when": "2027-01-01T00:00:00Z"
+},
+{
 "title": "재피어, 고객기록 무단조회",
 "kind": "sec",
 "basis": "party",
@@ -99,42 +135,6 @@
 "source": "보안뉴스",
 "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
 "when": "2026-12-31T09:19:00Z"
-},
-{
-"title": "앤트로픽도 해킹 표적 인정",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "보안뉴스",
-"url": "https://www.boannews.com/news/articleView.html?idxno=148381",
-"when": "2026-12-31T08:00:00Z"
-},
-{
-"title": "인도 ICICI은행 앱·웹 장애",
-"kind": "out",
-"basis": "party",
-"count": 1,
-"source": "Business Today",
-"url": "https://www.businesstoday.in/latest/corporate/story/icici-bank-customers-report-imobile-app-net-banking-issues-amid-fresh-banking-service-disruption-576591-2026-12-31",
-"when": "2026-12-31T07:54:00Z"
-},
-{
-"title": "CISA, HaloPSA 악용 경고",
-"kind": "sec",
-"basis": "official",
-"count": 1,
-"source": "CISA",
-"url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
-"when": "2026-12-31T00:00:00Z"
-},
-{
-"title": "깃허브 Actions 결함 긴급조치",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "Hacker News",
-"url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-"when": "2026-12-31T00:00:00Z"
 }
 ]
 }
