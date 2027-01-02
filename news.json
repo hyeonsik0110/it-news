@@ -1,6 +1,24 @@
 {
-"at": "2027-01-02T03:41:41Z",
+"at": "2027-01-02T09:42:09Z",
 "news": [
+{
+"title": "리투아니아 정부포털 해킹",
+"kind": "sec",
+"basis": "official",
+"count": 1,
+"source": "리투아니아 VSSA",
+"url": "https://www.boannews.com/news/articleView.html?idxno=148392",
+"when": "2027-01-02T07:37:00Z"
+},
+{
+"title": "메가존소프트 정보 유출",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "보안뉴스",
+"url": "https://www.boannews.com/news/articleView.html?idxno=148391",
+"when": "2027-01-02T04:10:00Z"
+},
 {
 "title": "서울대생 정보 깃허브 노출",
 "kind": "sec",
@@ -20,6 +38,15 @@
 "when": "2027-01-02T02:05:00Z"
 },
 {
+"title": "美 세금신고 서비스 유출",
+"kind": "sec",
+"basis": "official",
+"count": 1,
+"source": "美 주정부",
+"url": "https://www.boannews.com/news/articleView.html?idxno=148375",
+"when": "2027-01-02T00:06:00Z"
+},
+{
 "title": "iOS 27 노린 공격도구 발견",
 "kind": "sec",
 "basis": "official",
@@ -27,6 +54,15 @@
 "source": "iVerify",
 "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
 "when": "2027-01-02T00:00:00Z"
+},
+{
+"title": "미쉐린, 사이버 사고 발표",
+"kind": "sec",
+"basis": "official",
+"count": 1,
+"source": "미쉐린",
+"url": "https://www.stocktitan.net/news/MGDDY/michelin-information-concerning-a-cybersecurity-xcu75q6owkbj.html",
+"when": "2027-01-01T14:15:00Z"
 },
 {
 "title": "경기 장애인소득 정보 유출",
@@ -92,48 +128,12 @@
 "when": "2027-01-01T01:30:00Z"
 },
 {
-"title": "AI 점검 중 Nuclei 오염",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "Hacker News",
-"url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-"when": "2027-01-01T00:00:00Z"
-},
-{
-"title": "앤트로픽, 대화 제목 전송",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "Hacker News",
-"url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-"when": "2027-01-01T00:00:00Z"
-},
-{
 "title": "재피어, 고객기록 무단조회",
 "kind": "sec",
 "basis": "party",
 "count": 1,
 "source": "Hacker News",
 "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-"when": "2027-01-01T00:00:00Z"
-},
-{
-"title": "폭스잇 관리콘솔 침해",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "Hacker News",
-"url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-"when": "2027-01-01T00:00:00Z"
-},
-{
-"title": "HaloPSA 취약점 악용 경고",
-"kind": "sec",
-"basis": "official",
-"count": 1,
-"source": "CISA",
-"url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
 "when": "2027-01-01T00:00:00Z"
 }
 ]
