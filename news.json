@@ -1,6 +1,33 @@
 {
-"at": "2027-01-01T21:42:30Z",
+"at": "2027-01-02T03:41:41Z",
 "news": [
+{
+"title": "서울대생 정보 깃허브 노출",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "보안뉴스",
+"url": "https://www.boannews.com/news/articleView.html?idxno=148390",
+"when": "2027-01-02T02:50:00Z"
+},
+{
+"title": "비단, 개인정보 유출 가능성",
+"kind": "sec",
+"basis": "party",
+"count": 1,
+"source": "보안뉴스",
+"url": "https://www.boannews.com/news/articleView.html?idxno=148389",
+"when": "2027-01-02T02:05:00Z"
+},
+{
+"title": "iOS 27 노린 공격도구 발견",
+"kind": "sec",
+"basis": "official",
+"count": 1,
+"source": "iVerify",
+"url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"when": "2027-01-02T00:00:00Z"
+},
 {
 "title": "경기 장애인소득 정보 유출",
 "kind": "sec",
@@ -83,15 +110,6 @@
 "when": "2027-01-01T00:00:00Z"
 },
 {
-"title": "릴레이, 해킹 의심에 중단",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "코인텔레그래프",
-"url": "https://cointelegraph-kr.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
-"when": "2027-01-01T00:00:00Z"
-},
-{
 "title": "재피어, 고객기록 무단조회",
 "kind": "sec",
 "basis": "party",
@@ -110,31 +128,13 @@
 "when": "2027-01-01T00:00:00Z"
 },
 {
-"title": "데이터독, 파트너 계정 침해",
+"title": "HaloPSA 취약점 악용 경고",
 "kind": "sec",
-"basis": "party",
+"basis": "official",
 "count": 1,
-"source": "SiliconANGLE",
-"url": "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/",
-"when": "2026-12-31T22:59:00Z"
-},
-{
-"title": "KFC코리아 그룹웨어 유출",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "보안뉴스",
-"url": "https://www.boannews.com/news/articleView.html?idxno=148383",
-"when": "2026-12-31T09:37:00Z"
-},
-{
-"title": "소노, 고객정보 유출 인정",
-"kind": "sec",
-"basis": "party",
-"count": 1,
-"source": "보안뉴스",
-"url": "https://www.boannews.com/news/articleView.html?idxno=148382",
-"when": "2026-12-31T09:19:00Z"
+"source": "CISA",
+"url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+"when": "2027-01-01T00:00:00Z"
 }
 ]
 }
